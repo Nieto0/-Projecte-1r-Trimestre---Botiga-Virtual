@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+    <title>El meu portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="titul">
+            <li><a href="../index.html">
+                    <p><span class="console">Console</span><span class="gaming">Gaming</span></p>
+                </a></li>
+            <a href="./cistell.html" class="cistell">Cistell</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="./consoles.html">Consoles</a></li>
+                <li><a href="./jocs.html">Videojocs</a></li>
+                <li><a href="./accesoris.html">Accesoris</a></li>
+                <li><a href="./contacte.html">Contacta'ns</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="contacta_form">
+        <h1>Contacta'ns</h1>
+        <h4>Tens algun dubte sobre una comanda? Escriu-nos i et respondrem en 24 hores.</h4>
+    </div>
+    <form action="#" method="post">
+        <label for="nom">Nom i cognoms</label>
+        <input type="text" id="nom" name="nom">
+
+        <label for="correu">Correu electrònic</label>
+        <input type="email" id="correu" name="correu">
+
+        <label for="telefon">Telèfon (opcional)</label>
+        <input type="tel" id="telefon" name="telefon" placeholder="9 xifres">
+
+        <label for="motiu">Motiu del contacte</label>
+        <input id="motiu" name="motiu"></input>
+
+        <label for="comanda">Número de comanda (opcional)</label>
+        <input type="text" id="comanda" name="comanda" placeholder="Per exemple: BF-12345">
+
+        <label for="missatge">Missatge</label>
+        <textarea id="missatge" name="missatge" placeholder="Explica'ns en què et podem ajudar..."></textarea>
+
+        <lavel>
+            <input type="checkbox" name="privacitat" required>
+            He llegit i accepto la política de privacitat.
+        </lavel>
+
+        <button type="reset" class="esborrar">Esborra-ho tot</button>
+        <button type="submit" class="enviar">Envia el missatge</button>
+    </form>
+    <footer>
+        <p>&copy; 2026 ConsoleGaming - Tots els drets reservats</p>
+    </footer>
+
+</body>
+
+</html>

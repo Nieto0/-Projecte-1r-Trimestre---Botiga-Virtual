@@ -1,0 +1,266 @@
+body {
+    background-color: #ffffff;
+    margin: 0;
+}
+
+header {
+    background-color: #7c2020;
+    padding: 10px;
+}
+
+.titul li a {
+    margin: 0px;
+    text-decoration: none;
+    font-size: 40px;
+    font-family: fantasy;
+    overflow: hidden;
+}
+
+.titul {
+    padding: 11px;
+    text-decoration: none;
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.console {
+    color: #ffffff;
+}
+
+.gaming {
+    color: #ff2b2b;
+}
+
+.cistell {
+    color: #ffffff;
+    float: right;
+    margin: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+ul {
+    list-style-type: none;
+    overflow: hidden;
+    background-color: brown;
+    margin: 0;
+    border-radius: 15px;
+}
+
+ul li {
+    padding: 10px;
+    float: left;
+    width: 150px;
+    margin: 15px;
+    margin-left: -20px;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+footer {
+    background-color: #7c2020;
+    color: #ffffff;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    bottom: 0px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.inici {
+    background-color: brown;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 50px;
+    margin-left: 270px;
+    margin-right: 270px;
+}
+
+.ofertes {
+    background-color: #7c2020;
+    color: white;
+    padding: 13px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.info {
+    background-color: #ececec;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2px;
+    border-radius: 15px;
+    margin: 50px;
+    margin-top: -30px;
+    margin-left: 270px;
+    margin-right: 270px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.info h2 {
+    font-size: 15px;
+}
+
+.cate {
+    margin-left: 272px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.productes {
+    display: flex;
+    margin-left: 270px;
+    gap: 30px;
+}
+
+.consoles {
+    background-color: #7c2020;
+    width: 220px;
+    border-radius: 15px;
+    padding: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.consoles img {
+    width: 220px;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 10px;
+
+}
+
+.consoles a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+form {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    display: grid;
+    margin: auto;
+    max-width: 500px;
+    border: 2px solid brown;
+}
+
+label {
+    padding: 10px;
+    margin-left: -10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 100%;
+}
+
+input,
+textarea {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 7px;
+    border: 1px solid #afafaf;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    background-color: brown;
+    padding: 8px;
+    max-width: 140px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 2px solid brown;
+}
+
+.contacta_form {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.cons_lletra {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 10px;
+}
+
+.back {
+    background-color: #bdbdbd69;
+    margin-left: 370px;
+    margin-right: 400px;
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.consola {
+    background-color: #66666693;
+    width: 220px;
+    border-radius: 15px;
+    padding: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin: 10px;
+}
+
+.consola img {
+    width: 220px;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+.consola h4 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgba(255, 255, 255, 0.726);
+    margin-top: -7px;
+    margin-left: 7px;
+}
+
+.consola h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    margin-top: -20px;
+    margin-left: 7px;
+}
+
+.consola h1 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 15px;
+    margin-top: -15px;
+    margin-bottom: 7px;
+    color: rgb(194, 60, 60);
+}
+
+.boton {
+    background-color: rgba(78, 78, 78, 0.719);
+    padding: 1px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.boton h2 {
+    margin-top: 10px;
+}
